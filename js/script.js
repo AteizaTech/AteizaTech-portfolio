@@ -60,3 +60,96 @@ console.log(
 console.log(
     "Technology. Innovation. Problem Solving."
 );
+
+
+// =================================
+// 5. SCROLL REVEAL ANIMATIONS
+// =================================
+
+const animatedElements = document.querySelectorAll(
+    ".hero-content, .hero-visual, .section-heading, " +
+    ".about-content, .expertise-card, .project-card, " +
+    ".journey-item, .contact-box"
+);
+
+animatedElements.forEach(function(element) {
+    element.classList.add("reveal");
+});
+
+if ("IntersectionObserver" in window) {
+
+    const observer = new IntersectionObserver(
+        function(entries, observer) {
+
+            entries.forEach(function(entry) {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("visible");
+
+                    observer.unobserve(entry.target);
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.12
+        }
+    );
+
+    animatedElements.forEach(function(element) {
+        observer.observe(element);
+    });
+
+} else {
+
+    animatedElements.forEach(function(element) {
+        element.classList.add("visible");
+    });
+
+}
+
+
+// =================================
+// 6. PROJECT CATEGORY FILTER
+// =================================
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+
+const projectCards = document.querySelectorAll(".project-card");
+
+filterButtons.forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        // Remove active state from all buttons
+        filterButtons.forEach(function(btn) {
+            btn.classList.remove("active");
+        });
+
+        // Activate selected button
+        button.classList.add("active");
+
+        // Get selected category
+        const selectedCategory = button.dataset.filter;
+
+        // Show matching projects
+        projectCards.forEach(function(card) {
+
+            const projectCategory = card.dataset.category;
+
+            if (
+                selectedCategory === "all" ||
+                selectedCategory === projectCategory
+            ) {
+                card.classList.remove("hidden");
+            } else {
+                card.classList.add("hidden");
+            }
+
+        });
+
+    });
+
+});
