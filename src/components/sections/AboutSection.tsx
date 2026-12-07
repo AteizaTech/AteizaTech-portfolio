@@ -1,8 +1,9 @@
 import React from 'react';
 import Link from 'next/link';
-import { ArrowUpRight, User } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
+import { ProjectImage } from '@/components/ui/ProjectImage';
 import { Reveal } from '@/components/animations/Reveal';
 import { profileData } from '@/data/profile';
 
@@ -52,22 +53,17 @@ export function AboutSection() {
               </div>
             </div>
 
-            {/* Right Column: Optional Profile Image Slot + Identity Summary */}
+            {/* Right Column: Profile Image + Identity Summary */}
             <div className="lg:col-span-5">
               <div className="overflow-hidden rounded-xl border border-neutral-200 bg-white dark:border-[#192822] dark:bg-[#101A16]">
-                <div className="flex aspect-[4/3] flex-col items-center justify-center gap-3 border-b border-neutral-200 bg-neutral-100 px-6 text-center dark:border-[#192822] dark:bg-[#050807]">
-                  <div className="flex h-16 w-16 items-center justify-center rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-400">
-                    <User className="h-7 w-7" aria-hidden="true" />
-                  </div>
-                  <div className="space-y-1">
-                    <p className="text-sm font-medium text-neutral-900 dark:text-[#F0F5F2]">
-                      Profile Photograph Slot
-                    </p>
-                    <p className="max-w-xs text-xs text-neutral-500 dark:text-[#A1ADA7]">
-                      Optional portrait image placeholder. Add your verified headshot under public/images/profile/ when
-                      ready.
-                    </p>
-                  </div>
+                <div className="aspect-[4/3] w-full overflow-hidden border-b border-neutral-200 bg-black p-3 dark:border-[#192822]">
+                  <ProjectImage
+                    src="/assets/aistudio/file_00000000f9ec8211a9370ffec4fb1a28_33385ba3.png"
+                    alt="AteizaTech crest featuring brushed metallic A emblem with padlock shield, circuit lines, and digital network globe"
+                    title="AteizaTech Identity Emblem"
+                    category="Cybersecurity"
+                    className="object-contain"
+                  />
                 </div>
 
                 <dl className="divide-y divide-neutral-200 text-sm dark:divide-[#192822]">

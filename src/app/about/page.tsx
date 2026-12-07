@@ -1,8 +1,9 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowLeft, User } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
 import { Container } from '@/components/ui/Container';
+import { ProjectImage } from '@/components/ui/ProjectImage';
 import { profileData } from '@/data/profile';
 import { siteConfig } from '@/config/site';
 
@@ -87,13 +88,14 @@ export default function AboutPage() {
 
           <aside className="space-y-6 lg:col-span-4">
             <div className="overflow-hidden rounded-xl border border-neutral-200 bg-white dark:border-[#192822] dark:bg-[#101A16]">
-              <div className="flex aspect-[4/3] flex-col items-center justify-center gap-3 border-b border-neutral-200 bg-neutral-100 px-6 text-center dark:border-[#192822] dark:bg-[#050807]">
-                <div className="flex h-16 w-16 items-center justify-center rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-400">
-                  <User className="h-7 w-7" aria-hidden="true" />
-                </div>
-                <p className="text-xs text-neutral-500 dark:text-[#A1ADA7]">
-                  Optional profile image slot (public/images/profile/)
-                </p>
+              <div className="aspect-[4/3] w-full overflow-hidden border-b border-neutral-200 bg-black p-3 dark:border-[#192822]">
+                <ProjectImage
+                  src="/assets/aistudio/file_00000000f9ec8211a9370ffec4fb1a28_33385ba3.png"
+                  alt="AteizaTech crest featuring brushed metallic A emblem with padlock shield, circuit lines, and digital network globe"
+                  title="AteizaTech Identity Emblem"
+                  category="Cybersecurity"
+                  className="object-contain"
+                />
               </div>
               <dl className="divide-y divide-neutral-200 text-sm dark:divide-[#192822]">
                 {siteConfig.experienceLevels.map((exp) => (
