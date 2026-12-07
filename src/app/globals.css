@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-primary: #f6faf8;
+  --bg-secondary: #edf3ef;
+  --bg-card: #ffffff;
+  --text-primary: #0b1210;
+  --text-muted: #4b5e55;
+  --accent-primary: #059669;
+  --accent-secondary: #10b981;
+  --border-subtle: rgba(11, 18, 16, 0.1);
+  --border-accent: rgba(5, 150, 105, 0.28);
+}
+
+.dark {
+  --bg-primary: #050807;
+  --bg-secondary: #0b1210;
+  --bg-card: #101a16;
+  --text-primary: #f0f5f2;
+  --text-muted: #a1ada7;
+  --accent-primary: #10b981;
+  --accent-secondary: #34d399;
+  --border-subtle: rgba(240, 245, 242, 0.08);
+  --border-accent: rgba(16, 185, 129, 0.26);
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+html:not(.dark) {
+  color-scheme: light;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-body), system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display), system-ui, -apple-system, sans-serif;
+  text-wrap: balance;
+}
+
+code,
+pre,
+.font-mono {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+.subtle-grid-bg {
+  background-image:
+    linear-gradient(to right, var(--border-subtle) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border-subtle) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
