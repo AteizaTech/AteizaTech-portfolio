@@ -12,9 +12,9 @@ Replace all bracketed placeholders below with your verified details before shari
 ----------------------------------------------------
 CONTACT & PROFILES
 ----------------------------------------------------
-Email:    [Add verified email address]
+Email:    abubakar60y@gmail.com
 GitHub:   https://github.com/AteizaTech
-LinkedIn: [Add verified LinkedIn URL]
+LinkedIn: https://www.linkedin.com/in/abubakar-abdulmumin-62b1022b9
 Website:  [Add production portfolio domain]
 Location: [Add city/country if desired]
 

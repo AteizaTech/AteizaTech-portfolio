@@ -89,20 +89,16 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* Right Column: Technical Visual Container */}
+          {/* Right Column: Hero Logo Visual Container */}
           <div className="lg:col-span-5">
-            <div className="flex h-full flex-col overflow-hidden rounded-xl border border-neutral-200 bg-white dark:border-[#192822] dark:bg-[#0B1210]">
-              <div className="relative aspect-[4/3] w-full flex-1 overflow-hidden bg-[#050807]">
+            <div className="flex h-full flex-col overflow-hidden rounded-xl border border-neutral-200 bg-black dark:border-[#192822]">
+              <div className="relative flex aspect-[3/2] w-full flex-1 items-center justify-center overflow-hidden bg-black p-2">
                 <ProjectImage
-                  src="/images/hero-cyber-mesh.jpg"
-                  alt="Interconnected obsidian nodes and emerald data pathways bridging AI neural models and cybersecurity infrastructure"
-                  title="AI Engineering × Cybersecurity Topology"
+                  src="/images/hero-logo.jpg"
+                  alt="AteizaTech hero emblem featuring a brushed silver A crest with security padlock shield, circuit traces, and digital globe"
+                  title="AteizaTech Hero Logo"
                   category="Cybersecurity"
-                  className="lg:h-full"
-                />
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#050807]/80 via-transparent to-transparent"
+                  className="h-full w-full object-contain"
                 />
               </div>
 

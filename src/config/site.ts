@@ -22,12 +22,12 @@ export const siteConfig = {
     },
   ],
   contact: {
-    emailDisplay: 'contact@ateizatech.example (editable placeholder)',
-    emailHref: 'mailto:contact@ateizatech.example',
+    emailDisplay: 'abubakar60y@gmail.com',
+    emailHref: 'mailto:abubakar60y@gmail.com',
     githubUrl: 'https://github.com/AteizaTech',
     githubLabel: 'github.com/AteizaTech',
-    linkedinUrl: 'https://www.linkedin.com',
-    linkedinLabel: 'LinkedIn Profile (add verified URL)',
+    linkedinUrl: 'https://www.linkedin.com/in/abubakar-abdulmumin-62b1022b9',
+    linkedinLabel: 'linkedin.com/in/abubakar-abdulmumin-62b1022b9',
   },
   cv: {
     fileUrl: '/resume/Abdulmumin-Abubakar-Sideeq-CV-Template.txt',

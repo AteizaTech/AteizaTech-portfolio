@@ -62,7 +62,7 @@ export default function RootLayout({
     name: siteConfig.ownerName,
     alternateName: siteConfig.brandName,
     jobTitle: siteConfig.professionalTitle,
-    sameAs: [siteConfig.contact.githubUrl],
+    sameAs: [siteConfig.contact.githubUrl, siteConfig.contact.linkedinUrl],
     knowsAbout: ['Artificial Intelligence Engineering', 'Cybersecurity', 'Machine Learning', 'Network Security'],
   };
 
@@ -72,7 +72,10 @@ export default function RootLayout({
       className={`dark ${outfit.variable} ${plusJakarta.variable} ${jetbrainsMono.variable}`}
       suppressHydrationWarning
     >
-      <body className="min-h-screen bg-[#f6faf8] text-neutral-950 antialiased dark:bg-[#050807] dark:text-[#F0F5F2]">
+      <body
+        className="min-h-screen bg-[#f6faf8] text-neutral-950 antialiased dark:bg-[#050807] dark:text-[#F0F5F2]"
+        suppressHydrationWarning
+      >
         <Script id="ateizatech-theme-init" strategy="beforeInteractive">
           {`(function(){try{var t=localStorage.getItem('ateizatech-theme');if(t==='light'){document.documentElement.classList.remove('dark');}else{document.documentElement.classList.add('dark');}}catch(e){}})();`}
         </Script>
