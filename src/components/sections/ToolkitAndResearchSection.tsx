@@ -18,7 +18,7 @@ export function ToolkitAndResearchSection() {
           {/* Research & Laboratory Highlights */}
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <SectionHeading
-              index="04"
+              index="07"
               title="Research & Lab Highlights"
               subtitle="Documented technical notes, AI evaluation studies, and controlled security lab observations."
             />
@@ -62,7 +62,7 @@ export function ToolkitAndResearchSection() {
           {/* Technical Toolkit separated into AI Engineering and Cybersecurity */}
           <div className="mt-20 border-t border-neutral-200/80 pt-16 dark:border-[#192822]">
             <SectionHeading
-              index="05"
+              index="08"
               title="Technical Stack"
               subtitle="Tools and libraries organized across AI Engineering and Cybersecurity with honest learning-stage descriptions."
             />

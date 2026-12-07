@@ -33,7 +33,7 @@ export function ProjectsSection({ limit, showViewAllLink = true }: ProjectsSecti
         <Reveal>
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
             <SectionHeading
-              index="03"
+              index="05"
               title="Projects & Experiments"
               subtitle="Completed builds, active learning experiments, and clearly labeled upcoming directions across AI Engineering and Cybersecurity."
             />

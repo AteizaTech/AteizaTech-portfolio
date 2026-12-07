@@ -175,7 +175,7 @@ export default async function ProjectDetailPage({
 
             <section className="rounded-xl border border-neutral-200 bg-white p-6 dark:border-[#192822] dark:bg-[#101A16]">
               <h2 className="text-lg font-semibold text-neutral-950 dark:text-[#F0F5F2]">
-                Limitations & Future Improvements
+                Limitations, Lessons Learned &amp; Next Steps
               </h2>
               <div className="mt-4 grid gap-6 sm:grid-cols-2">
                 <div>
@@ -199,6 +199,18 @@ export default async function ProjectDetailPage({
                   </ul>
                 </div>
               </div>
+              {project.lessonsLearned && project.lessonsLearned.length > 0 ? (
+                <div className="mt-6 border-t border-neutral-200/80 pt-5 dark:border-[#192822]">
+                  <h3 className="text-xs font-semibold tracking-wider text-neutral-900 dark:text-[#F0F5F2]">
+                    Lessons Learned
+                  </h3>
+                  <ul className="mt-2 space-y-1.5 text-xs leading-relaxed text-neutral-600 dark:text-[#A1ADA7]">
+                    {project.lessonsLearned.map((item) => (
+                      <li key={item}>· {item}</li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null}
             </section>
           </div>
 

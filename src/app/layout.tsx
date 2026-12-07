@@ -5,6 +5,7 @@ import './globals.css';
 import { ThemeProvider } from '@/components/theme/ThemeProvider';
 import { Header } from '@/components/navigation/Header';
 import { Footer } from '@/components/layout/Footer';
+import { SplashScreen } from '@/components/splash/SplashScreen';
 import { siteConfig } from '@/config/site';
 
 const outfit = Outfit({
@@ -77,13 +78,14 @@ export default function RootLayout({
         suppressHydrationWarning
       >
         <Script id="ateizatech-theme-init" strategy="beforeInteractive">
-          {`(function(){try{var t=localStorage.getItem('ateizatech-theme');if(t==='light'){document.documentElement.classList.remove('dark');}else{document.documentElement.classList.add('dark');}}catch(e){}})();`}
+          {`(function(){try{var t=localStorage.getItem('ateizatech-theme');if(t==='light'){document.documentElement.classList.remove('dark');}else{document.documentElement.classList.add('dark');}var isHome=window.location.pathname==='/';var seen=sessionStorage.getItem('ateizatech-splash-seen')==='1';var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;if(isHome&&!seen&&!reduced){document.documentElement.setAttribute('data-splash','active');}}catch(e){}})();`}
         </Script>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
         />
         <ThemeProvider>
+          <SplashScreen />
           <a
             href="#main-content"
             className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-emerald-600 focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-white"

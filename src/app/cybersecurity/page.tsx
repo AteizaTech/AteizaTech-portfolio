@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { ArrowLeft, ArrowRight, Shield } from 'lucide-react';
 import { Container } from '@/components/ui/Container';
 import { ProjectImage } from '@/components/ui/ProjectImage';
+import { SecurityLab } from '@/components/cybersecurity/SecurityLab';
 import { securityLearningAreas, toolkitCategories } from '@/data/skills';
 import { securityProjects } from '@/data/security-projects';
 import { securityLabs } from '@/data/research';
@@ -42,8 +43,18 @@ export default function CybersecurityPage() {
           </p>
         </header>
 
-        {/* Learning Focus */}
+        {/* Interactive Security Lab Diagrams */}
         <section className="mt-14">
+          <h2 className="text-2xl font-semibold tracking-tight text-neutral-950 dark:text-[#F0F5F2]">
+            Interactive Topology &amp; Packet Inspection Lab
+          </h2>
+          <div className="mt-6">
+            <SecurityLab />
+          </div>
+        </section>
+
+        {/* Learning Focus */}
+        <section className="mt-16 border-t border-neutral-200/80 pt-14 dark:border-[#192822]">
           <h2 className="text-2xl font-semibold tracking-tight text-neutral-950 dark:text-[#F0F5F2]">
             Security Learning Focus
           </h2>

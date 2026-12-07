@@ -17,7 +17,7 @@ export function ContactSection() {
           <div className="grid gap-12 lg:grid-cols-12 lg:items-start">
             <div className="space-y-6 lg:col-span-5">
               <SectionHeading
-                index="07"
+                index="09"
                 title="Contact"
                 subtitle="Open to technical conversations, learning collaborations, internships, and constructive feedback across AI Engineering and Cybersecurity."
               />

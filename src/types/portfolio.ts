@@ -31,6 +31,7 @@ export interface Project {
   findings: string[];
   results: string;
   limitations: string[];
+  lessonsLearned?: string[];
   futureImprovements: string[];
   technologies: string[];
   image: string;

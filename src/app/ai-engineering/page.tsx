@@ -4,6 +4,8 @@ import Link from 'next/link';
 import { ArrowLeft, ArrowRight, Cpu } from 'lucide-react';
 import { Container } from '@/components/ui/Container';
 import { ProjectImage } from '@/components/ui/ProjectImage';
+import { NeuralNetwork } from '@/components/ai-engineering/NeuralNetwork';
+import { MLWorkflow } from '@/components/ai-engineering/MLWorkflow';
 import { aiLearningAreas, toolkitCategories } from '@/data/skills';
 import { aiProjects } from '@/data/ai-projects';
 
@@ -42,8 +44,23 @@ export default function AiEngineeringPage() {
           </p>
         </header>
 
-        {/* Learning Focus */}
+        {/* Interactive Neural & Workflow Diagrams */}
         <section className="mt-14">
+          <h2 className="text-2xl font-semibold tracking-tight text-neutral-950 dark:text-[#F0F5F2]">
+            Interactive AI Visualizations
+          </h2>
+          <div className="mt-6 grid gap-6 lg:grid-cols-12">
+            <div className="min-w-0 lg:col-span-6">
+              <NeuralNetwork />
+            </div>
+            <div className="min-w-0 lg:col-span-6">
+              <MLWorkflow />
+            </div>
+          </div>
+        </section>
+
+        {/* Learning Focus */}
+        <section className="mt-16 border-t border-neutral-200/80 pt-14 dark:border-[#192822]">
           <h2 className="text-2xl font-semibold tracking-tight text-neutral-950 dark:text-[#F0F5F2]">
             Current Learning Focus
           </h2>

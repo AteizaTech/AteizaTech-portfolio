@@ -1,7 +1,9 @@
 import React from 'react';
 import { HeroSection } from '@/components/sections/HeroSection';
 import { AboutSection } from '@/components/sections/AboutSection';
-import { ExpertiseSection } from '@/components/sections/ExpertiseSection';
+import { AiVisualizationSection } from '@/components/sections/AiVisualizationSection';
+import { CybersecurityLabSection } from '@/components/sections/CybersecurityLabSection';
+import { AiSecurityBridgeSection } from '@/components/sections/AiSecurityBridgeSection';
 import { ProjectsSection } from '@/components/sections/ProjectsSection';
 import { JourneySection } from '@/components/sections/JourneySection';
 import { ToolkitAndResearchSection } from '@/components/sections/ToolkitAndResearchSection';
@@ -12,7 +14,9 @@ export default function HomePage() {
     <>
       <HeroSection />
       <AboutSection />
-      <ExpertiseSection />
+      <AiVisualizationSection />
+      <CybersecurityLabSection />
+      <AiSecurityBridgeSection />
       <ProjectsSection />
       <JourneySection />
       <ToolkitAndResearchSection />
