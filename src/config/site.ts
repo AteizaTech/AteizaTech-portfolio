@@ -30,8 +30,8 @@ export const siteConfig = {
     linkedinLabel: 'linkedin.com/in/abubakar-abdulmumin-62b1022b9',
   },
   cv: {
-    fileUrl: '/resume/Abdulmumin-Abubakar-Sideeq-CV-Template.txt',
-    fileName: 'Abdulmumin-Abubakar-Sideeq-CV-Template.txt',
+    fileUrl: '/Abdulmumin%20Abubakar_resume.pdf',
+    fileName: 'Abdulmumin Abubakar_resume.pdf',
     label: 'Download CV',
   },
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || '',
