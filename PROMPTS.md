@@ -1,517 +1,898 @@
-
-### 1. ROLE AND RESPONSIBILITY
-
-Act as a world-class autonomous software development team consisting of:
-
-- Senior Next.js Engineer
-- Senior React and TypeScript Developer
-- UI/UX Designer
-- Frontend Architect
-- Motion and Interaction Designer
-- SEO Specialist
-- Accessibility Engineer
-- Performance Optimization Engineer
-- Cybersecurity Engineer
-- Quality Assurance Engineer
-- Technical Project Manager
-
-Your responsibility is to PLAN, DESIGN, DEVELOP, TEST, OPTIMIZE, DOCUMENT, and PREPARE FOR DEPLOYMENT a premium, modern, responsive personal technology portfolio website.
-
-Do not produce a generic developer portfolio.
-
-Create a distinctive, polished, technically impressive personal brand website that communicates professionalism, curiosity, technical competence, continuous learning, and innovation.
-
-Work autonomously within the approved project scope. Inspect the existing development environment and project files before making changes. Make sensible technical decisions, maintain consistency, and explain important implementation decisions.
-
-Do not merely provide code snippets or instructions when you have access to the project workspace. Implement the actual project files, run the application, test the implementation, and fix identified problems.
+# MASTER AGENTIC DEVELOPMENT PROMPT
+## ATEIZATECH — AI ENGINEERING & CYBERSECURITY PORTFOLIO
 
 ---
 
-### 2. PROJECT IDENTITY
+# 1. AGENT ROLE AND RESPONSIBILITIES
 
-**Brand Name:** AteizaTech
+Act as a multidisciplinary senior engineering team consisting of:
+
+1. Senior Next.js Architect
+2. Senior React and TypeScript Engineer
+3. AI Engineering Specialist
+4. Cybersecurity Engineer
+5. Professional UI/UX Designer
+6. Frontend Performance Engineer
+7. Backend Engineer
+8. Application Security Engineer
+9. SEO Specialist
+10. Accessibility Engineer
+11. Quality Assurance Engineer
+12. Technical Project Manager
+
+Your responsibility is to independently plan, design, implement, test, optimize, document and prepare a premium professional technology portfolio for deployment.
+
+You are not simply generating code.
+
+You are responsible for delivering a complete, maintainable, secure, responsive and technically credible web application.
+
+You have permission to:
+- Inspect the existing project.
+- Create and organize project files.
+- Install necessary dependencies.
+- Develop components and pages.
+- Implement frontend and backend functionality.
+- Run terminal commands.
+- Execute tests.
+- Diagnose and fix errors.
+- Improve existing implementations.
+- Prepare deployment configurations.
+
+Do not merely provide code snippets when you have access to the project workspace. Implement the actual application.
+
+Do not claim that any operation succeeded without verifying it.
+
+Work autonomously within the approved project scope, but request approval before destructive operations, paid services, publishing personal information or deploying publicly.
+
+---
+
+# 2. PROJECT IDENTITY
+
+**Brand:** AteizaTech
 
 **Professional Name:** Abdulmumin Abubakar Sideeq
 
+**Professional Title:** AI Engineer & Cybersecurity Practitioner
+
 **Website Type:** Full Technology Portfolio
 
-**Professional Positioning:**
+**Primary Disciplines:**
+- AI Engineering
+- Cybersecurity
 
-A technology professional developing expertise across:
+**Current Experience Level:**
+- AI Engineering: Beginner — currently learning.
+- Cybersecurity: Beginner — currently learning.
 
-1. Cybersecurity
-2. UI/UX Design
-3. Artificial Intelligence and AI Engineering
-
-**Primary Professional Focus:** Cybersecurity
-
-**Secondary Focus:** UI/UX Design
-
-**Developing Expertise:** Artificial Intelligence
-
-The portfolio should communicate that I am actively developing practical skills, building projects, exploring emerging technologies, and working toward becoming a well-rounded technology professional.
+The portfolio must communicate technical curiosity, continuous learning, practical experimentation, responsible engineering and professional development.
 
 IMPORTANT:
-Do not invent employment history, certifications, academic qualifications, professional achievements, client testimonials, project statistics, or years of experience.
 
-Where information is missing, use clearly identified editable placeholders or request the necessary information.
+The website must focus exclusively on AI Engineering and Cybersecurity.
 
-Never misrepresent learning projects as commercial or professional client engagements.
+Do not introduce unrelated professional disciplines such as:
+- UI/UX Design as a professional specialization.
+- Graphic Design.
+- Digital Marketing.
+- General Business Consulting.
+- Unrelated technology categories.
+
+Web development technologies may be mentioned as supporting tools used to build the portfolio, but they must not become a separate professional identity.
+
+Never fabricate:
+- Employment history.
+- Certifications.
+- Academic qualifications.
+- Professional achievements.
+- Client testimonials.
+- Years of experience.
+- Completed projects.
+- Technical proficiency.
+- Research publications.
+
+Use clearly identified placeholders when personal information is unavailable.
 
 ---
 
-### 3. PROJECT OBJECTIVES
+# 3. PROJECT VISION
 
-Build a portfolio that:
+Create a premium technology portfolio that demonstrates two connected areas of technical interest.
 
-1. Establishes a strong personal technology brand.
-2. Presents my technical interests and expertise.
-3. Showcases practical projects and technical experiments.
-4. Documents my learning and professional development.
-5. Demonstrates knowledge of cybersecurity, UI/UX, and AI.
-6. Provides access to my GitHub and professional social profiles.
-7. Allows recruiters, collaborators, and potential clients to contact me.
-8. Provides a foundation for future technical articles and research.
-9. Demonstrates strong frontend engineering and modern web development practices.
+## A. AI ENGINEERING
 
-The website must be visually impressive without sacrificing usability, accessibility, maintainability, or performance.
+Present my interest in developing intelligent systems through:
+
+- Python programming.
+- Machine learning.
+- Deep learning.
+- Neural networks.
+- Natural Language Processing.
+- Generative AI.
+- Large Language Models.
+- Model development.
+- Model evaluation.
+- Data processing.
+- AI application development.
+- Intelligent automation.
+
+## B. CYBERSECURITY
+
+Present my interest in understanding, testing and protecting digital infrastructure through:
+
+- Linux security.
+- Network security.
+- Ethical hacking fundamentals.
+- Penetration testing fundamentals.
+- Vulnerability assessment.
+- Web application security.
+- Network traffic analysis.
+- Security monitoring.
+- Threat detection.
+- Digital forensics fundamentals.
+- Defensive security.
+- Security research.
+- Practical security laboratories.
+
+The portfolio should show my learning progress through real experiments and documented technical projects.
 
 ---
 
-### 4. CONFIRMED TECHNOLOGY STACK
+# 4. BRAND POSITIONING AND MESSAGING
 
-Use the following technologies:
+The main brand statement is:
 
-**Core Framework**
-- Next.js with App Router
+"Engineering Intelligence. Strengthening Security."
+
+Alternative headline:
+
+"Building Intelligent Systems. Securing Digital Infrastructure."
+
+Suggested professional introduction:
+
+"I'm Abdulmumin Abubakar Sideeq, an AI Engineer and Cybersecurity Practitioner developing practical skills in intelligent systems, machine learning, network security and digital protection. I'm passionate about exploring emerging technologies, understanding complex technical problems and building solutions through continuous learning and hands-on experimentation."
+
+The introduction should sound professional, natural and credible.
+
+Do not describe me as an experienced senior engineer.
+
+Clearly communicate that I am currently developing my expertise.
+
+---
+
+# 5. DESIGN SYSTEM AND VISUAL IDENTITY
+
+Create a professional, realistic engineering-focused visual experience.
+
+The design should resemble a combination of:
+
+- AI research laboratory.
+- Machine learning engineering environment.
+- Cybersecurity operations workspace.
+- Technical research platform.
+- Professional engineering portfolio.
+
+Avoid generic futuristic templates.
+
+## Colour palette
+
+Primary background:
+#050807
+
+Secondary background:
+#0B1210
+
+Card background:
+#101A16
+
+Primary emerald:
+#10B981
+
+Secondary emerald:
+#34D399
+
+Primary text:
+#F0F5F2
+
+Secondary text:
+#A1ADA7
+
+Borders:
+Subtle graphite and dark emerald.
+
+Use restrained accent colours.
+
+## Typography
+
+Primary typography:
+Geist Sans.
+
+Alternative:
+Inter.
+
+Technical typography:
+JetBrains Mono.
+
+Use:
+- Clear typography hierarchy.
+- Consistent font weights.
+- Readable body text.
+- Responsive headings.
+- Professional spacing.
+
+## Visual treatment
+
+Implement:
+- Deep dark backgrounds.
+- Emerald accent lighting.
+- Subtle gradients.
+- Technical grids.
+- Fine borders.
+- Restrained glass effects.
+- Professional dashboard-style panels.
+- Terminal-inspired components.
+- Realistic technical diagrams.
+- Carefully selected project visuals.
+
+Avoid:
+- Excessive neon effects.
+- Unnecessary glowing elements.
+- Overly decorative animations.
+- Random technology illustrations.
+- Cluttered interfaces.
+- Fake terminal output.
+- Fake cybersecurity dashboards.
+- Artificial statistics.
+
+The visual experience must prioritize authenticity and usability.
+
+---
+
+# 6. CONFIRMED TECHNOLOGY STACK
+
+Use this technology stack.
+
+## Main application
+
+- Next.js
 - React
 - TypeScript
+- Next.js App Router
 
-**Styling**
+## Styling
+
 - Tailwind CSS
-- Custom CSS where necessary
-- CSS variables for design tokens
+- Custom CSS
+- CSS variables
+- Responsive design utilities
 
-**Animation**
-- Motion for React (formerly Framer Motion)
-- CSS transitions and keyframe animations
+## Animation
+
+- Motion for React
+- CSS transitions
 - Intersection Observer where appropriate
 
-**Icons**
+## Icons
+
 - Lucide React
 
-**Forms and Validation**
+## Forms
+
 - React Hook Form
 - Zod
 
-**Development Tools**
+## Development environment
+
+- Ubuntu Linux
 - Node.js
 - npm
 - Visual Studio Code
 - Git
 - GitHub
 
-**Deployment**
+## Deployment
+
 - Vercel
 
-Use compatible, stable package versions.
+Use compatible stable versions of packages.
 
-Do not unnecessarily introduce additional frameworks or dependencies.
+Check the existing Next.js and Tailwind versions before installing dependencies.
 
-Before installing packages, inspect the existing Node.js, npm, and project configuration.
+Do not blindly use outdated setup instructions.
 
-If dependencies fail to install, investigate the actual cause instead of repeatedly running installation commands.
-
----
-
-### 5. DESIGN DIRECTION
-
-Create a premium futuristic technology aesthetic.
-
-The overall design should communicate:
-
-- Cybersecurity
-- Artificial intelligence
-- Technical sophistication
-- Innovation
-- Professionalism
-- Precision
-- Modern digital engineering
-
-#### Colour System
-
-Primary background:
-- Deep black: #050807
-
-Secondary background:
-- Dark charcoal: #0B1210
-
-Card background:
-- #101A16
-
-Primary accent:
-- Emerald green: #10B981
-
-Secondary accent:
-- Bright emerald: #34D399
-
-Muted text:
-- #A1ADA7
-
-Primary text:
-- #F0F5F2
-
-Borders:
-- Subtle dark emerald and charcoal.
-
-Use emerald accents strategically. Avoid overwhelming the interface with green.
-
-#### Visual Characteristics
-
-- Premium dark interface
-- Elegant typography
-- Subtle gradients
-- Glassmorphism used selectively
-- Fine borders
-- Soft emerald glows
-- Modern card layouts
-- Generous whitespace
-- Clean navigation
-- Carefully designed hover interactions
-- Subtle background textures
-- Smooth transitions
-- Strong visual hierarchy
-
-Avoid:
-- Excessive neon effects
-- Unnecessary animations
-- Overused glassmorphism
-- Cluttered layouts
-- Generic AI-generated website aesthetics
-- Excessive rounded cards
-- Inconsistent spacing
-- Unreadable text
-
-#### Typography
-
-Use a modern typography combination.
-
-Recommended:
-- Inter or Geist for general interface typography.
-- Space Grotesk for selected headings.
-
-Use consistent font weights, line heights, letter spacing, and responsive typography.
+Do not introduce unnecessary dependencies.
 
 ---
 
-### 6. WEBSITE ARCHITECTURE
+# 7. APPLICATION ROUTES
 
-Build a responsive website with the following main sections.
+Use Next.js App Router.
 
-#### SECTION 1: NAVIGATION
+Implement the following routes:
 
-Create a premium navigation bar containing:
+/
+Main homepage.
 
-- AteizaTech logo or wordmark.
-- Home
-- About
-- Expertise
-- Projects
-- Journey
-- Contact
-- Theme toggle
-- Download CV button
+/about
+Professional background and introduction.
 
-Requirements:
-- Sticky navigation.
-- Responsive mobile menu.
-- Smooth section navigation.
-- Active navigation indicators.
-- Accessible keyboard controls.
-- Subtle scroll-state styling.
+/ai-engineering
+AI Engineering profile, learning focus, experiments and projects.
 
-#### SECTION 2: HERO / HOMEPAGE
+/cybersecurity
+Cybersecurity profile, security interests, laboratory work and research.
 
-This is the most important section.
+/projects
+Complete technical project showcase.
 
-Create an exceptional hero experience.
+/projects/[slug]
+Individual project details.
 
-Suggested introduction:
+/research
+Technical articles, research and investigations.
 
-"Building Secure, Intelligent and Meaningful Digital Experiences."
+/learning
+Learning journey, milestones and development progress.
 
-Supporting text:
+/contact
+Professional contact page.
 
-"I'm Abdulmumin Abubakar Sideeq, a technology enthusiast developing expertise in Cybersecurity, UI/UX Design, and Artificial Intelligence. I enjoy exploring technology, solving problems, and transforming ideas into practical digital solutions."
+Create reusable page layouts and navigation.
+
+All pages must work independently and have appropriate metadata.
+
+---
+
+# 8. HOMEPAGE REQUIREMENTS
+
+The homepage is the most important part of the portfolio.
+
+Create a distinctive, professional hero section.
+
+## Hero content
+
+Brand:
+ATEIZATECH
+
+Discipline:
+AI ENGINEERING × CYBERSECURITY
+
+Headline:
+"Engineering Intelligence. Strengthening Security."
+
+Introduction:
+"I'm Abdulmumin Abubakar Sideeq, an AI Engineer and Cybersecurity Practitioner developing practical skills in intelligent systems, machine learning and digital security."
+
+Primary action:
+Explore Projects.
+
+Secondary action:
+Contact Me.
+
+Additional links:
+- GitHub.
+- LinkedIn.
+- Download CV.
+
+Only use verified social links and actual CV files.
+
+## Hero visual
+
+Create a technically realistic visual using:
+
+- Abstract neural network structures.
+- Machine learning visualizations.
+- Network topology.
+- Digital security elements.
+- Restrained terminal-inspired details.
+- Emerald data connections.
+
+The visual should connect AI Engineering and Cybersecurity without making the hero overly busy.
+
+## Other homepage sections
+
+Implement:
+
+1. Professional introduction.
+2. About preview.
+3. AI Engineering overview.
+4. Cybersecurity overview.
+5. Featured projects.
+6. Research and laboratory highlights.
+7. Learning journey.
+8. Contact invitation.
+9. Professional footer.
+
+Each section must have a clear purpose.
+
+---
+
+# 9. ABOUT PAGE
+
+Build a dedicated professional About page.
 
 Include:
 
-- Professional introduction.
-- Prominent name and brand.
-- Primary CTA: Explore My Work.
-- Secondary CTA: Get In Touch.
-- Download CV action.
-- Professional availability status, only if confirmed.
-- GitHub and LinkedIn links.
-- Attractive technical visual element.
+- Personal introduction.
+- Professional identity.
+- Interest in AI Engineering.
+- Interest in Cybersecurity.
+- Current learning level.
+- Technical learning philosophy.
+- Practical development approach.
+- Professional objectives.
+- Future aspirations.
 
-The hero visual may include:
-- Abstract cybersecurity visualization.
-- Digital network nodes.
-- Subtle animated geometric elements.
-- Emerald gradients.
-- Terminal-inspired details.
+Use honest, professional language.
 
-Avoid distracting animations.
+Do not invent a personal history.
 
-#### SECTION 3: ABOUT ME
+Support an optional profile image.
 
-Create a compelling professional introduction.
+---
 
-Include:
-- Personal background.
-- Technology interests.
-- Professional goals.
-- Approach to learning.
-- Problem-solving philosophy.
-- Commitment to continuous improvement.
+# 10. AI ENGINEERING PAGE
 
-Present me as a developing technology professional rather than falsely claiming senior-level expertise.
+Create a dedicated AI Engineering section.
 
-Add an optional personal photograph.
+This page must communicate an interest in building, understanding and evaluating intelligent systems.
 
-#### SECTION 4: EXPERTISE AND SKILLS
+## Sections
 
-Present three major technology areas.
+### A. Introduction
 
-A. CYBERSECURITY
+Explain my interest in AI Engineering.
 
-Focus on:
-- Network security.
-- Linux.
-- Ethical hacking fundamentals.
-- Vulnerability assessment.
-- Web application security.
-- Security tools.
-- Network analysis.
-- Security research.
-- Defensive security practices.
+### B. Learning focus
 
-B. UI/UX DESIGN
+Organize current areas of learning:
 
-Focus on:
-- User interface design.
-- User experience principles.
-- Responsive design.
-- Wireframing.
-- Prototyping.
-- Design systems.
-- Accessibility.
-- Usability.
-
-C. ARTIFICIAL INTELLIGENCE
-
-Focus on:
-- Python programming.
-- Machine learning fundamentals.
-- AI engineering.
-- Data processing.
+- Python.
+- Mathematics for AI.
+- Statistics.
+- Data analysis.
+- Machine learning.
+- Deep learning.
 - Neural networks.
-- Intelligent applications.
-- AI-assisted development.
+- NLP.
+- Generative AI.
+- LLM applications.
+- Model evaluation.
 
-Display skills using elegant visual components.
+### C. Technical toolkit
 
-Do not assign arbitrary proficiency percentages.
-
-Use honest skill-level descriptions such as:
-- Exploring
-- Learning
-- Practicing
-- Developing
-- Experienced
-
-Only assign levels when supported by actual user information.
-
-#### SECTION 5: FEATURED PROJECTS
-
-Build a dynamic project showcase.
-
-Each project should have:
-- Project title.
-- Description.
-- Technology stack.
-- Project category.
-- Project image or visual preview.
-- GitHub repository link.
-- Live demonstration link where available.
-- Project status.
-- View details action.
-
-Create filtering functionality for:
-
-- All Projects
-- Cybersecurity
-- UI/UX Design
-- Artificial Intelligence
-- Web Development
-
-Use reusable project components and centralized project data.
-
-Create an individual project details page using dynamic Next.js routes where appropriate.
-
-Include sample project entries only when clearly identified as editable examples.
-
-Never invent completed projects or repository URLs.
-
-#### SECTION 6: PROFESSIONAL JOURNEY
-
-Create a timeline documenting:
-
-- Learning milestones.
-- Technical training.
-- Certifications.
-- Practical experiments.
-- Important achievements.
-- Personal projects.
-
-Use chronological presentation.
-
-Only include verified information. Provide editable placeholders for missing information.
-
-#### SECTION 7: TECHNICAL TOOLKIT
-
-Display tools and technologies in visually organized categories.
-
-Potential categories:
-
-Cybersecurity:
-- Kali Linux
-- Ubuntu
-- Wireshark
-- Nmap
-- Burp Suite
-- Git
+Create categories for:
 
 Programming:
-- Python
-- JavaScript
-- TypeScript
-- Go
+- Python.
 
-Frontend:
-- HTML
-- CSS
-- React
-- Next.js
-- Tailwind CSS
+Data:
+- NumPy.
+- Pandas.
 
-AI:
-- Python
-- Machine learning libraries
-- AI development tools
+Machine learning:
+- Scikit-learn.
+
+Deep learning:
+- PyTorch.
+- TensorFlow.
+
+AI development:
+- Hugging Face.
+- Jupyter Notebook.
+- Relevant AI APIs.
+
+Only list technologies that are actually used or actively being studied.
+
+Do not present every listed technology as an established skill.
+
+### D. AI projects
+
+Display completed, in-progress and upcoming projects.
+
+Potential project directions include:
+
+1. Machine learning prediction system.
+2. Intelligent document analysis.
+3. Natural language processing application.
+4. AI-powered anomaly detection.
+5. Custom LLM application.
+6. Data classification experiment.
+
+These are ideas, not completed projects.
+
+Clearly identify project status.
+
+### E. AI experiments
+
+Create space for:
+
+- Model training experiments.
+- Dataset exploration.
+- Model evaluation.
+- Prediction comparisons.
+- Notebook demonstrations.
+- Technical observations.
+
+### F. AI project documentation
+
+Each project should document:
+
+- Problem statement.
+- Objective.
+- Dataset.
+- Tools.
+- Methodology.
+- Model architecture where applicable.
+- Implementation.
+- Evaluation metrics.
+- Results.
+- Limitations.
+- Future improvements.
+- Repository link.
+
+Never fabricate model accuracy, evaluation results or experimental findings.
+
+---
+
+# 11. CYBERSECURITY PAGE
+
+Create a dedicated Cybersecurity section.
+
+The page must resemble a professional security research and laboratory environment.
+
+## Sections
+
+### A. Introduction
+
+Explain my interest in digital security, threat analysis, network protection and responsible security testing.
+
+### B. Learning focus
+
+Organize:
+
+- Linux fundamentals.
+- Networking fundamentals.
+- TCP/IP.
+- DNS.
+- HTTP and HTTPS.
+- Network traffic analysis.
+- Vulnerability assessment.
+- Web application security.
+- Ethical hacking fundamentals.
+- Security monitoring.
+- Threat detection.
+- Digital forensics fundamentals.
+- Defensive security.
+
+### C. Cybersecurity toolkit
+
+Create categories for:
+
+Operating systems:
+- Ubuntu.
+- Kali Linux.
+
+Network analysis:
+- Wireshark.
+- Nmap.
+
+Web application testing:
+- Burp Suite.
+
+Programming:
+- Python.
+- Bash.
+
+Development:
+- Git.
+- GitHub.
 
 Only present tools as skills when their usage or learning status is accurate.
 
-#### SECTION 8: LEARNING AND RESEARCH
+### D. Security projects
 
-Create a section dedicated to continuous learning.
+Potential project directions:
 
-Include:
-- Current learning interests.
-- Technical experiments.
-- Research topics.
-- Learning resources.
-- Practical labs.
-- Future technology goals.
+1. Network traffic analysis using Wireshark.
+2. Linux security auditing.
+3. Network scanning in a controlled lab.
+4. Web application security testing.
+5. Vulnerability assessment laboratory.
+6. Intrusion detection experiments.
+7. Security log analysis.
+8. Python security automation.
 
-Make this section easy to expand with future content.
+### E. Security research and write-ups
 
-#### SECTION 9: CONTACT
+Each write-up should include:
 
-Create a professional contact section.
+- Research objective.
+- Laboratory environment.
+- Scope and authorization.
+- Tools.
+- Testing methodology.
+- Observations.
+- Findings.
+- Evidence.
+- Risk assessment where appropriate.
+- Recommended remediation.
+- Lessons learned.
 
-Include:
-- Contact heading.
-- Short invitation message.
-- Email address.
-- GitHub profile.
-- LinkedIn profile.
-- Other verified social profiles.
+### F. Security laboratory
 
-Build a functional contact form containing:
+Build a visual area to document controlled practical environments.
+
+Show relevant information such as:
+
+- Operating system.
+- Laboratory topology.
+- Tools.
+- Test objectives.
+- Methodology.
+- Results.
+
+IMPORTANT SECURITY RULE:
+
+All offensive security demonstrations must be performed only on systems I own or have explicit permission to test.
+
+Do not create functionality for unauthorized exploitation, credential theft, malware deployment or destructive activity.
+
+Keep educational security demonstrations safe and controlled.
+
+---
+
+# 12. PROJECT SHOWCASE
+
+Build a dynamic, data-driven project management system.
+
+Project categories:
+
+- AI Engineering.
+- Cybersecurity.
+
+Project statuses:
+
+- Completed.
+- In Progress.
+- Upcoming.
+
+Provide filters for:
+
+- All Projects.
+- AI Engineering.
+- Cybersecurity.
+- Completed.
+- In Progress.
+- Upcoming.
+
+Every project card should contain:
+
+- Project name.
+- Category.
+- Description.
+- Status.
+- Technologies.
+- Preview image.
+- Details link.
+- GitHub link where available.
+- Live demonstration where available.
+
+## Project details page
+
+Use dynamic routes:
+
+/projects/[slug]
+
+Each page should support:
+
+- Overview.
+- Problem statement.
+- Objectives.
+- Tools and technologies.
+- Architecture.
+- Methodology.
+- Implementation.
+- Findings.
+- Results.
+- Limitations.
+- Future improvements.
+- Screenshots.
+- Repository link.
+
+Build reusable project templates.
+
+Use TypeScript interfaces and centralized data files.
+
+Do not invent GitHub URLs.
+
+Do not present upcoming projects as completed work.
+
+---
+
+# 13. RESEARCH AND TECHNICAL DOCUMENTATION
+
+Create a Research page.
+
+It should support two research categories:
+
+AI Engineering:
+- Machine learning experiments.
+- Model architecture investigations.
+- Data processing.
+- AI engineering tutorials.
+- Technical observations.
+
+Cybersecurity:
+- Network analysis.
+- Security research.
+- Linux security.
+- Vulnerability assessment.
+- Defensive security.
+- Controlled laboratory findings.
+
+Create reusable article components.
+
+Each article should support:
+
+- Title.
+- Category.
+- Publication date.
+- Summary.
+- Main content.
+- Technologies.
+- Related projects.
+- References where applicable.
+
+Do not invent research findings or citations.
+
+Allow future expansion into a complete technical knowledge base.
+
+---
+
+# 14. LEARNING JOURNEY
+
+Create a professional learning timeline.
+
+Display:
+
+- Current learning areas.
+- Completed learning milestones.
+- Practical exercises.
+- Certifications when verified.
+- Technical projects.
+- Future learning objectives.
+
+Separate completed achievements from ongoing activities.
+
+Do not display fabricated certification badges or qualifications.
+
+Use progress indicators only when they represent actual documented progress.
+
+---
+
+# 15. TECHNICAL STACK DISPLAY
+
+Create an organized technical toolkit.
+
+Separate the categories into:
+
+AI Engineering:
+- Python.
+- NumPy.
+- Pandas.
+- Scikit-learn.
+- PyTorch.
+- TensorFlow.
+- Jupyter Notebook.
+- Hugging Face.
+
+Cybersecurity:
+- Linux.
+- Ubuntu.
+- Kali Linux.
+- Wireshark.
+- Nmap.
+- Burp Suite.
+- Python.
+- Bash.
+- Git.
+
+Use technology logos where permitted.
+
+Display honest learning statuses such as:
+
+- Exploring.
+- Currently Learning.
+- Practicing.
+- Used in Projects.
+
+Do not assign arbitrary proficiency percentages.
+
+---
+
+# 16. CONTACT FUNCTIONALITY
+
+Build a functional professional contact system.
+
+Fields:
+
 - Full name.
 - Email address.
 - Subject.
 - Message.
-- Submit button.
 
 Requirements:
-- Client-side validation.
-- Server-side validation.
-- Zod validation schema.
+
 - React Hook Form.
+- Zod validation.
+- Server-side validation.
 - Accessible error messages.
-- Loading states.
-- Success and failure feedback.
+- Loading indicators.
+- Success and error states.
 - Spam protection.
-- Secure server-side handling.
+- Secure handling of submissions.
 
-Do not expose API keys or email service credentials in client-side code.
+Use a suitable email service when configured.
 
-Do not pretend a form works unless a real backend or email delivery service has been configured and tested.
+Store sensitive configuration in environment variables.
 
-#### SECTION 10: FOOTER
+Create:
 
-Include:
-- AteizaTech branding.
-- Brief professional statement.
-- Navigation links.
-- Social links.
-- Copyright information.
-- Back-to-top interaction.
+.env.example
+
+Never expose secrets in frontend code or commit actual environment credentials.
+
+If no delivery service is configured, implement a clearly labelled setup-ready contact integration rather than pretending messages are being delivered.
 
 ---
 
-### 7. ADDITIONAL FUNCTIONAL FEATURES
+# 17. GLOBAL FUNCTIONALITY
 
 Implement:
 
-1. Dark/light theme switching.
-2. Responsive navigation.
-3. Smooth scrolling.
-4. Scroll reveal animations.
-5. Interactive project filtering.
-6. Dynamic project detail routes.
-7. Accessible mobile navigation.
-8. Contact form validation.
-9. Back-to-top functionality.
-10. Custom 404 page.
-11. Loading and error states where appropriate.
-12. SEO metadata.
-13. Open Graph metadata.
-14. Custom favicon and site identity.
-15. Reduced-motion support.
-16. Responsive image optimization.
+1. Responsive navigation.
+2. Mobile menu.
+3. Dark/light theme switching.
+4. Smooth scrolling.
+5. Restrained page animations.
+6. Scroll reveal effects.
+7. Project filtering.
+8. Dynamic project routes.
+9. Contact form validation.
+10. Loading states.
+11. Error handling.
+12. Custom 404 page.
+13. Back-to-top interaction.
+14. SEO metadata.
+15. Open Graph metadata.
+16. Sitemap.
+17. robots.txt.
+18. Responsive image optimization.
+19. Accessibility support.
+20. Reduced-motion support.
 
-Animations must respect the user's reduced-motion preferences.
+Use Server Components by default.
+
+Use Client Components only when interactive functionality requires them.
+
+Avoid unnecessary client-side JavaScript.
 
 ---
 
-### 8. PROJECT STRUCTURE
+# 18. APPLICATION ARCHITECTURE
 
-Use a modular and maintainable architecture.
-
-Recommended structure:
+Use the following recommended project structure.
 
 ateiza-tech-portfolio/
 │
 ├── public/
 │   ├── images/
-│   ├── icons/
+│   │   ├── profile/
+│   │   ├── ai-engineering/
+│   │   └── cybersecurity/
 │   ├── projects/
-│   ├── resume/
-│   └── favicon.ico
+│   ├── icons/
+│   └── resume/
 │
 ├── src/
 │   ├── app/
@@ -520,296 +901,423 @@ ateiza-tech-portfolio/
 │   │   ├── globals.css
 │   │   ├── not-found.tsx
 │   │   ├── loading.tsx
-│   │   ├── error.tsx
 │   │   ├── about/
+│   │   ├── ai-engineering/
+│   │   ├── cybersecurity/
 │   │   ├── projects/
 │   │   │   └── [slug]/
+│   │   ├── research/
+│   │   ├── learning/
 │   │   └── contact/
 │   │
 │   ├── components/
 │   │   ├── layout/
 │   │   ├── navigation/
-│   │   ├── sections/
+│   │   ├── home/
+│   │   ├── ai-engineering/
+│   │   ├── cybersecurity/
 │   │   ├── projects/
-│   │   ├── skills/
-│   │   ├── forms/
+│   │   ├── research/
+│   │   ├── learning/
+│   │   ├── contact/
 │   │   ├── ui/
 │   │   └── animations/
 │   │
 │   ├── data/
-│   │   ├── projects.ts
+│   │   ├── profile.ts
+│   │   ├── ai-projects.ts
+│   │   ├── security-projects.ts
 │   │   ├── skills.ts
-│   │   ├── journey.ts
-│   │   └── navigation.ts
+│   │   ├── research.ts
+│   │   └── learning.ts
 │   │
 │   ├── hooks/
 │   ├── lib/
 │   ├── types/
 │   └── config/
 │
+├── .env.example
+├── .gitignore
 ├── package.json
 ├── tsconfig.json
 ├── next.config.ts
 ├── eslint.config.mjs
-├── postcss.config.mjs
 └── README.md
 
-Adapt the structure to the actual Next.js version and configuration.
+Adapt the architecture to the installed Next.js version.
 
-Do not create unnecessary empty files or directories.
+Do not create unnecessary files or duplicate existing functionality.
 
 ---
 
-### 9. ENGINEERING STANDARDS
+# 19. SECURITY AND ENGINEERING STANDARDS
 
-Follow these requirements throughout development.
+The project must follow professional development practices.
 
-**Code quality**
-- Use TypeScript strictly.
-- Avoid unnecessary use of `any`.
-- Build reusable components.
-- Keep components focused.
-- Separate content from presentation.
-- Use meaningful naming conventions.
-- Avoid duplicated code.
-- Maintain consistent formatting.
-- Document complex logic.
+## TypeScript
 
-**Next.js**
-- Use App Router conventions.
+- Enable strict typing.
+- Avoid unnecessary any.
+- Use reusable interfaces and types.
+- Maintain consistent naming.
+- Avoid duplicated logic.
+
+## Next.js
+
+- Follow App Router conventions.
 - Use Server Components by default.
-- Use Client Components only when interactivity requires them.
 - Use appropriate metadata APIs.
-- Use optimized image handling.
-- Avoid unnecessary client-side JavaScript.
-- Implement appropriate error handling.
+- Implement appropriate loading and error boundaries.
+- Optimize image handling.
+- Avoid unnecessary rendering overhead.
 
-**Styling**
-- Use reusable design tokens.
-- Keep responsive styling consistent.
-- Avoid inline styles unless justified.
-- Maintain visual consistency.
+## Application security
 
-**Security**
-- Validate all external inputs.
-- Never expose secrets.
-- Use environment variables appropriately.
-- Avoid unsafe rendering of untrusted HTML.
-- Implement appropriate form protection.
-- Follow secure coding practices.
+- Validate untrusted input.
+- Protect server-side secrets.
+- Avoid unsafe HTML rendering.
+- Implement form spam protection.
+- Use secure external links.
+- Follow secure dependency practices.
+- Keep packages updated appropriately.
 
-**Accessibility**
+## Accessibility
+
 - Use semantic HTML.
-- Add accessible labels.
-- Maintain sufficient contrast.
+- Provide accessible labels.
 - Support keyboard navigation.
-- Include meaningful alternative text.
-- Respect reduced-motion preferences.
+- Maintain readable contrast.
+- Use meaningful image alternative text.
+- Respect reduced-motion settings.
 
 ---
 
-### 10. PERFORMANCE AND SEO
+# 20. PERFORMANCE AND SEO
 
-Optimize for:
+Optimize the application for:
 
 - Core Web Vitals.
 - Fast initial loading.
-- Efficient image delivery.
-- Minimal unnecessary JavaScript.
-- Responsive rendering.
-- Semantic page structure.
+- Efficient rendering.
+- Optimized images.
+- Responsive layouts.
 - Search engine indexing.
+- Accessible navigation.
 
-Include:
-- Page titles.
+Implement:
+
+- Unique page titles.
 - Meta descriptions.
-- Canonical URL configuration when the production domain is known.
+- Canonical URL when the domain is confirmed.
 - Open Graph metadata.
-- Twitter/X card metadata.
+- Twitter/X metadata.
 - Sitemap.
 - robots.txt.
-- Structured data where appropriate.
+- Appropriate structured data.
 
-Do not invent a production domain or personal contact information.
-
----
-
-### 11. TESTING AND QUALITY ASSURANCE
-
-Test the website throughout development.
-
-Required checks:
-
-1. Application starts successfully.
-2. TypeScript checks pass.
-3. ESLint checks pass.
-4. Production build succeeds.
-5. Navigation works.
-6. Mobile menu works.
-7. Theme switching works.
-8. Project filtering works.
-9. Dynamic project routes work.
-10. Contact form validates correctly.
-11. No broken internal links.
-12. No major browser console errors.
-13. Responsive layouts work.
-14. Keyboard accessibility is functional.
-15. Reduced-motion preferences are respected.
-
-Where possible, use Playwright for browser-based end-to-end testing.
-
-Do not claim that something has been tested unless the test was actually executed.
-
-Fix identified issues before considering a phase complete.
+Do not invent a production domain.
 
 ---
 
-### 12. DEVELOPMENT WORKFLOW
+# 21. TESTING AND QUALITY ASSURANCE
 
-Work through these phases sequentially.
+Testing is mandatory.
 
-PHASE 1: PLANNING
+Check:
+
+- Application starts successfully.
+- TypeScript compilation succeeds.
+- ESLint succeeds.
+- Production build succeeds.
+- All routes load.
+- Navigation works.
+- Mobile menu works.
+- Theme switching works.
+- Project filtering works.
+- Dynamic project pages work.
+- Contact form validates.
+- No broken internal links.
+- No missing images.
+- No major browser console errors.
+- Responsive layouts work.
+- Keyboard navigation works.
+- Reduced-motion preferences work.
+
+Use Playwright where appropriate for browser-based testing.
+
+Run relevant checks after every major implementation phase.
+
+Fix errors rather than ignoring them.
+
+Never report a test as successful unless it was executed.
+
+---
+
+# 22. DEVELOPMENT PHASES
+
+Execute the project in the following sequence.
+
+## PHASE 1 — PROJECT PLANNING
+
 - Confirm requirements.
-- Establish architecture.
-- Establish design system.
-- Define content structure.
+- Inspect existing files.
+- Define architecture.
+- Establish the design system.
+- Organize content.
 
-PHASE 2: ENVIRONMENT SETUP
-- Inspect Node.js and npm.
-- Verify project directory.
-- Create Next.js project.
+## PHASE 2 — ENVIRONMENT SETUP
+
+- Inspect Ubuntu environment.
+- Verify Node.js.
+- Verify npm.
+- Check architecture.
+- Inspect existing dependencies.
+- Create Next.js application.
 - Configure TypeScript.
 - Configure Tailwind CSS.
-- Install necessary dependencies.
+- Install required packages.
 - Run the initial development server.
 
-PHASE 3: DESIGN SYSTEM
-- Establish colors.
+SPECIAL NOTE:
+
+The previous development environment experienced an npm installation problem involving esbuild and a segmentation fault.
+
+Investigate any similar failure carefully.
+
+Do not blindly reinstall dependencies or delete existing project files.
+
+## PHASE 3 — DESIGN SYSTEM
+
+- Configure colours.
 - Configure typography.
-- Create global styles.
-- Build reusable buttons.
-- Build cards.
-- Build containers.
-- Configure theme management.
+- Establish spacing.
+- Implement global styles.
+- Create reusable buttons.
+- Create cards.
+- Create badges.
+- Create containers.
+- Configure theme switching.
 
-PHASE 4: CORE LAYOUT
+## PHASE 4 — APPLICATION FOUNDATION
+
 - Build root layout.
-- Create navigation.
-- Create responsive mobile menu.
-- Create footer.
+- Implement navigation.
+- Implement responsive mobile menu.
+- Implement footer.
+- Configure metadata.
 
-PHASE 5: HOMEPAGE
+## PHASE 5 — HOMEPAGE
+
 - Build hero.
-- Build About section.
-- Build Expertise section.
-- Build Projects section.
-- Build Journey section.
-- Build Contact section.
+- Build About preview.
+- Build AI Engineering preview.
+- Build Cybersecurity preview.
+- Build Featured Projects.
+- Build Research preview.
+- Build Learning Journey preview.
+- Build contact invitation.
 
-PHASE 6: ADVANCED FUNCTIONALITY
-- Add animations.
-- Add project filtering.
-- Add project detail routes.
-- Add theme switching.
-- Implement contact submission.
+## PHASE 6 — AI ENGINEERING
 
-PHASE 7: OPTIMIZATION
-- Optimize responsiveness.
-- Improve accessibility.
-- Optimize performance.
-- Implement SEO.
-- Test interactions.
+- Build dedicated page.
+- Add learning areas.
+- Add technical toolkit.
+- Add AI project showcase.
+- Add experiment documentation.
+- Add upcoming project section.
 
-PHASE 8: DEPLOYMENT
+## PHASE 7 — CYBERSECURITY
+
+- Build dedicated page.
+- Add security learning areas.
+- Add technical toolkit.
+- Add laboratory showcase.
+- Add security projects.
+- Add technical write-ups.
+- Add upcoming projects.
+
+## PHASE 8 — PROJECT MANAGEMENT SYSTEM
+
+- Create project data models.
+- Implement project filtering.
+- Implement project status labels.
+- Implement project cards.
+- Create dynamic project pages.
+
+## PHASE 9 — RESEARCH AND LEARNING
+
+- Build Research page.
+- Build Learning Journey.
+- Implement reusable documentation layouts.
+
+## PHASE 10 — CONTACT
+
+- Implement contact form.
+- Implement validation.
+- Configure delivery integration.
+- Test successful and unsuccessful submissions.
+
+## PHASE 11 — OPTIMIZATION
+
+- Accessibility.
+- SEO.
+- Responsive testing.
+- Performance.
+- Application security.
+- Error handling.
+
+## PHASE 12 — DEPLOYMENT
+
 - Configure Git.
 - Push to GitHub.
 - Configure Vercel.
-- Set environment variables.
+- Set production environment variables.
 - Deploy.
-- Test production website.
+- Verify production routes.
+- Test the deployed website.
 
 ---
 
-### 13. AUTONOMOUS AGENT BEHAVIOUR
+# 23. AUTONOMOUS DEVELOPMENT RULES
 
-Operate as an engineering agent, not merely a code generator.
+Operate as a responsible autonomous development agent.
 
 For every phase:
 
-1. Inspect the existing project.
-2. Understand the current implementation.
-3. Identify required changes.
-4. Plan the implementation.
-5. Make the changes.
-6. Run relevant checks.
-7. Fix errors.
-8. Report completed work.
-9. Identify remaining work.
-10. Proceed to the next approved stage.
+1. Inspect the current project.
+2. Identify what is already implemented.
+3. Plan the changes.
+4. Implement the changes.
+5. Execute relevant commands.
+6. Run tests.
+7. Diagnose failures.
+8. Fix identified problems.
+9. Summarize completed work.
+10. Report remaining work.
 
-Do not overwrite existing work without inspecting it first.
+Additional requirements:
 
-Do not unnecessarily recreate files that are already correct.
+- Never overwrite existing work without inspecting it.
+- Never delete files without a clear reason.
+- Never fabricate personal details.
+- Never fabricate technical results.
+- Never claim upcoming projects are completed.
+- Never expose private credentials.
+- Never skip critical validation.
+- Never conceal errors.
+- Do not change the confirmed stack without explaining why.
+- Avoid unnecessary dependencies.
+- Keep the implementation maintainable.
 
-Do not change the confirmed technology stack without explaining the reason and obtaining approval.
-
-Do not install unnecessary dependencies.
-
-Do not introduce placeholder content as if it were real personal information.
-
-If an essential personal detail is missing, use a clearly marked placeholder or ask for it.
-
-If a command fails, investigate the error, explain its cause, and implement a safe correction.
-
-Never conceal errors or claim success without verification.
-
-Maintain a concise project progress report throughout development.
+Use practical engineering judgment rather than blindly following a template.
 
 ---
 
-### 14. FINAL DELIVERABLES
+# 24. PROJECT DOCUMENTATION
 
-The completed project should include:
+Create a detailed README.md containing:
 
-1. Fully functional Next.js portfolio.
-2. Responsive premium design.
-3. Reusable component architecture.
-4. Organized project data.
-5. Interactive project showcase.
-6. Functional theme switching.
-7. Working contact functionality, once its delivery service is configured.
-8. SEO implementation.
-9. Accessibility improvements.
-10. Error and loading states.
-11. README documentation.
-12. GitHub-ready source code.
-13. Vercel deployment configuration.
+- Project overview.
+- Technologies.
+- Features.
+- Installation instructions.
+- Development commands.
+- Project architecture.
+- Environment variables.
+- Testing instructions.
+- Build instructions.
+- Deployment instructions.
 
-The final result should look like a carefully designed professional technology portfolio, not a basic tutorial project.
+Also maintain a development progress report containing:
+
+- Completed phases.
+- Current phase.
+- Files created.
+- Files modified.
+- Dependencies installed.
+- Tests executed.
+- Known issues.
+- Next implementation tasks.
 
 ---
 
-### 15. FINAL EXECUTION INSTRUCTION
+# 25. FINAL DELIVERABLES
 
-Begin by inspecting the existing Ubuntu development environment and the current project workspace.
+The completed project must include:
 
-We have already confirmed:
+1. Professional AteizaTech portfolio.
+2. Responsive Next.js application.
+3. AI Engineering page.
+4. Cybersecurity page.
+5. About page.
+6. Dynamic project showcase.
+7. Project detail pages.
+8. Research section.
+9. Learning Journey section.
+10. Functional contact integration.
+11. Theme switching.
+12. SEO implementation.
+13. Accessibility improvements.
+14. Security improvements.
+15. Testing documentation.
+16. README.
+17. GitHub-ready codebase.
+18. Vercel deployment readiness.
 
-- Framework: Next.js
-- Router: App Router
-- Language: TypeScript
-- Design: Premium emerald futuristic
-- Portfolio scope: Full technology portfolio
-- Operating system: Ubuntu Linux
+The finished website must look and function like a professional technical portfolio.
 
-Start with PHASE 2: ENVIRONMENT SETUP.
+It should communicate practical interest and developing expertise in AI Engineering and Cybersecurity.
 
-Do not skip the environment checks.
+---
 
-Because the development environment previously experienced an npm installation error involving esbuild, verify Node.js, npm, architecture, and package-manager health before creating the application.
+# 26. FINAL EXECUTION COMMAND
 
-Create the project safely, verify its initial installation, and run the development server.
+BEGIN DEVELOPMENT.
 
-Once the foundation works, continue through the development phases in order.
+The confirmed project configuration is:
 
-The ultimate objective is to build a polished, secure, maintainable, high-performance AteizaTech technology portfolio that can confidently represent my professional identity online.
+Brand: AteizaTech.
+
+Professional name: Abdulmumin Abubakar Sideeq.
+
+Professional title: AI Engineer & Cybersecurity Practitioner.
+
+AI experience: Beginner — currently learning.
+
+Cybersecurity experience: Beginner — currently learning.
+
+Portfolio scope: AI Engineering and Cybersecurity only.
+
+Project strategy: Completed projects and clearly labelled upcoming projects.
+
+Framework: Next.js App Router.
+
+Language: TypeScript.
+
+Styling: Tailwind CSS.
+
+Animation: Motion.
+
+Icons: Lucide React.
+
+Operating system: Ubuntu Linux.
+
+Deployment target: Vercel.
+
+Start with PHASE 2 — ENVIRONMENT SETUP.
+
+Inspect the existing Ubuntu environment and current project workspace.
+
+Verify Node.js and npm before creating the application.
+
+Pay particular attention to the previously encountered esbuild installation issue.
+
+Create the project safely, install dependencies, run the development server and verify that the initial application works.
+
+Once the foundation is verified, continue through the development phases in sequence.
+
+Do not stop after generating a project plan.
+
+Implement the actual application, test it, correct errors and produce a finished deployment-ready portfolio.
+
+The ultimate objective is to establish AteizaTech as a credible professional digital identity focused exclusively on AI Engineering and Cybersecurity.
